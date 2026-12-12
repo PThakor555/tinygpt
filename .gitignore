@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.DS_Store
+
+# trained models (too big for git)
+out*/
+
+# generated data (recreate with: python data/prepare.py)
+data/*.bin
+data/meta.json
+data/input.txt
